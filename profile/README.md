@@ -24,6 +24,6 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt adds the laye
 
 ## Status
 
-Early and experimental. Interfaces will change. Issues, ideas and PRs are welcome.
+Build in progress - phase 1 done, but interfaces will change. Issues, ideas and PRs are welcome.
 
 Maintained by [@jaysen](https://github.com/jaysen).
