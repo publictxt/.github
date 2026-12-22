@@ -1,6 +1,6 @@
 # PublicTxt
-
-An open ecosystem for federated public knowledge infrastructure built on plaintext and git.
+ 
+**A federated knowledge commons built on plain text and Git.**
 
 Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes them for free as a static site with client-side faceted search, and lets wikis find, follow, mirror and fork each other. No central platform, no lock-in, no cost.
 
@@ -40,8 +40,9 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 - **ActivityPub integration:** take part in the wider fediverse.
 - **Knowledge graph output:** export linked content as a queryable graph.
 
-## Status
+## Contributing
 
-Phase 1 is done: publishing, faceted search, and following and mirroring remote repos work. Interfaces will change. Issues, ideas and PRs are welcome.
+- Maintained by [@jaysen](https://github.com/jaysen).
+- Support this work by funding me at [ko-fi.com/jaysennaidoo](https://ko-fi.com/jaysennaidoo)
+- Interfaces will change. Issues, ideas and PRs are welcome. 
 
-Maintained by [@jaysen](https://github.com/jaysen). Support this work by funding me at [ko-fi.com/jaysennaidoo](https://ko-fi.com/jaysennaidoo)
