@@ -31,4 +31,4 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 
 Phase 1 is done: publishing, faceted search, and following and mirroring remote repos work. Interfaces will change. Issues, ideas and PRs are welcome.
 
-Maintained by [@jaysen](https://github.com/jaysen)
+Maintained by [@jaysen](https://github.com/jaysen). Support this work at [Ko-Fi](https://ko-fi.com/jaysennaidoo)
