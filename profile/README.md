@@ -21,9 +21,22 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 | [publictext](https://github.com/publictxt/publictext) | Core concept, spec and documentation | Markdown |
 | [publictxt.net](https://github.com/publictxt/publictxt.net) | .NET libraries; home of the planned web app, discovery node and aggregator | C#, .NET |
 
-## Roadmap
+## Where things stand
 
-- **Discovery node and aggregator** (publictxt.net): find and browse repos across the network. Optional; any repo works without it.
+**Works today:**
+
+- Publishing a Markdown wiki as a searchable site
+- Following, mirroring and forking other repos. For now this is through Obsidian on desktop, in an early-release plugin
+
+**Next:**
+
+- Polished releases of the two Obsidian plugins, working well together.
+- A custom schema configured per repo, to follow wikis that organise folders and bookmarks differently.
+
+**Later:**
+
+- **PublicTxt Web:** follow and browse wikis in your browser, without Obsidian
+- **Discovery node and aggregator:** find wikis beyond the ones you follow, through [aggregators](wiki/publictxt/projects/publictxt-web/PublicTxt%20Aggregator.md) (discovery nodes) that anyone can run. Each follows many repos and publishes an index of them as a Git repo. Early prototype in progress. Optional; any repo works without it.
 - **ActivityPub integration:** take part in the wider fediverse.
 - **Knowledge graph output:** export linked content as a queryable graph.
 
@@ -31,4 +44,4 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 
 Phase 1 is done: publishing, faceted search, and following and mirroring remote repos work. Interfaces will change. Issues, ideas and PRs are welcome.
 
-Maintained by [@jaysen](https://github.com/jaysen). Support this work at [Ko-Fi](https://ko-fi.com/jaysennaidoo)
+Maintained by [@jaysen](https://github.com/jaysen). Support this work by funding me at [ko-fi.com/jaysennaidoo](https://ko-fi.com/jaysennaidoo)
