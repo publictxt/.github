@@ -15,10 +15,10 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [publictxt](https://github.com/publictxt/publictxt) | Core concept, spec and documentation | Markdown |
 | [publictxt-pages](https://github.com/publictxt/publictxt-pages) | Static-site generator with client-side faceted search for PublicTxt and Obsidian repos | Python, Hugo, Pagefind |
 | [obsidian-markdown-remotes](https://github.com/publictxt/obsidian-markdown-remotes) | Obsidian plugin that connects your vault to other Markdown wikis; mirror and fork content from any Markdown git repo | TypeScript |
 | [obsidian-publictxt-facets](https://github.com/publictxt/obsidian-publictxt-facets) | Faceted tag search inside Obsidian, matching publictxt-pages | TypeScript |
-| [publictext](https://github.com/publictxt/publictext) | Core concept, spec and documentation | Markdown |
 | [publictxt.net](https://github.com/publictxt/publictxt.net) | .NET libraries; home of the planned web app, discovery node and aggregator | C#, .NET |
 
 ## Where things stand
