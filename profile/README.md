@@ -19,7 +19,7 @@ Your notes stay as plain Markdown in a git repo you own. PublicTxt publishes the
 | [publictxt-pages](https://github.com/publictxt/publictxt-pages) | Static-site generator with client-side faceted search for PublicTxt and Obsidian repos | Python, Hugo, Pagefind |
 | [obsidian-markdown-remotes](https://github.com/publictxt/obsidian-markdown-remotes) | Obsidian plugin that connects your vault to other Markdown wikis; mirror and fork content from any Markdown git repo | TypeScript |
 | [obsidian-publictxt-facets](https://github.com/publictxt/obsidian-publictxt-facets) | Faceted tag search inside Obsidian, matching publictxt-pages | TypeScript |
-| [publictxt.net](https://github.com/publictxt/publictxt.net) | .NET libraries; home of the planned web app, discovery node and aggregator | C#, .NET |
+| [publictxt-dotnet](https://github.com/publictxt/publictxt-dotnet) | .NET libraries; home of the planned web app, discovery node and aggregator | C#, .NET |
 
 ## Where things stand
 
